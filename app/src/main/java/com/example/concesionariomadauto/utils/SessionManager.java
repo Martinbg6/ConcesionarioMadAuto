@@ -1,0 +1,44 @@
+package com.example.concesionariomadauto.utils;
+
+import android.content.Context;
+import android.content.SharedPreferences;
+
+public class SessionManager {
+    // Constantes para gestionar el estado de la sesion
+    private static final String PREF_NAME = "UserSession";
+    private static final String KEY_IS_LOGGED_IN = "isLoggedIn";
+    private static final String KEY_USERNAME = "username";
+
+    private SharedPreferences pref;
+    private SharedPreferences.Editor editor;
+    private Context context;
+
+    public SessionManager(Context context) {
+        this.context = context;
+        pref = context.getSharedPreferences(PREF_NAME, Context.MODE_PRIVATE);
+        editor = pref.edit();
+    }
+
+    // Crear sesión de login
+    public void createLoginSession(String username) {
+        editor.putBoolean(KEY_IS_LOGGED_IN, true);
+        editor.putString(KEY_USERNAME, username);
+        editor.commit();
+    }
+
+    // Verificar si el usuario está logueado
+    public boolean isLoggedIn() {
+        return pref.getBoolean(KEY_IS_LOGGED_IN, false);
+    }
+
+    // Obtener el nombre del usuario logueado
+    public String getUsername() {
+        return pref.getString(KEY_USERNAME, null);
+    }
+
+    // Cerrar sesión
+    public void logout() {
+        editor.clear();
+        editor.commit();
+    }
+}

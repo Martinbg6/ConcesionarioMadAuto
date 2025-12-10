@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="@drawable/mercedes">
+
+    <ImageView
+        android:id="@+id/imageView2"
+        android:layout_width="139dp"
+        android:layout_height="133dp"
+        app:srcCompat="@drawable/images" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="32dp"
+        android:gravity="center"
+        android:text="CONCESIONARIO DE COCHES MADAUTO"
+        android:textColor="@color/teal_200"
+        android:textSize="32sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tvWelcome"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="32dp"
+        android:gravity="center_horizontal"
+        android:text="¡Bienvenido, !"
+        android:textColor="#FFE925"
+        android:textSize="24sp"
+        android:textStyle="bold" />
+
+    <Button
+        android:id="@+id/btnManageCars"
+        android:layout_width="171dp"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:background="@color/material_dynamic_primary60"
+        android:shadowColor="#E91E63"
+        android:text="Gestionar Coches" />
+
+    <Button
+        android:id="@+id/btnManageClients"
+        android:layout_width="169dp"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:background="@color/material_dynamic_primary60"
+        android:text="Gestionar Clientes" />
+
+    <Button
+        android:id="@+id/btnSellCar"
+        android:layout_width="165dp"
+        android:layout_height="wrap_content"
+        android:background="@color/teal_700"
+        android:layout_marginBottom="16dp"
+        android:text="Vender Coche" />
+
+    <Button
+        android:id="@+id/btnListSales"
+        android:layout_width="167dp"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:background="@color/purple_200"
+        android:text="Consultar Ventas" />
+
+    <Button
+        android:id="@+id/btnLogout"
+        android:layout_width="166dp"
+        android:layout_height="wrap_content"
+        android:background="@android:color/holo_red_dark"
+        android:text="Cerrar Sesión" />
+
+
+
+</LinearLayout>
